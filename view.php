@@ -107,7 +107,7 @@ if ((optional_param('approveselected', false, PARAM_BOOL) || optional_param('del
 }
 
 // Since this page has 2 forms interacting with each other, all params must be passed in GET, thus
-// $PAGE->url will be as it has recieved the request.
+// $PAGE->url will be as it has received the request.
 $PAGE->set_url($view->get_pageurl());
 $PAGE->set_title($view->get_title());
 $PAGE->set_heading($COURSE->fullname);
